@@ -1,9 +1,6 @@
-* Home
-* Custom Entrances/Exits
-> * General info
-
-> * Teleporter
-
-> * Portal
-
-> * Drop
+# * Home
+# * Custom Entrances/Exits
+* General info
+* Teleporter
+* Portal
+* Drop
