@@ -1,5 +1,5 @@
-# * Home
-# * Custom Entrances/Exits
+# Home
+# Custom Entrances/Exits
 * General info
 * Teleporter
 * Portal
