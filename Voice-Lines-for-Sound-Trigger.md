@@ -4,6 +4,6 @@ The syntax goes:
 < Sound Name > (copy and paste it)
 <Who says it?>:  <what>
 
-# Great thanks to <contributors> for helping to document sounds!>
+## Great thanks to contributors for helping to document sounds!>
 
-## Sound list:
+# Sound list:
