@@ -159,51 +159,53 @@ GLaDOS Test Chamber 15
 # Chapter 5: The Escape
 ## GLaDOS' Chamber
 
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
+* **glados.fgbrvtrap02** - *I honestly, TRULY didn't think you'd fall for that.*
+* **glados.fgbrvtrap03** - *In fact, I devised a much more elaborate trap further ahead, for when you got through this easy one.*
+* **glados.fgbrvtrap05** - *If I'd known you'd let yourself get captured this easily, I would have just dangled a turkey leg on a rope from the ceiling.*
+* **glados.fgbturrets01** - *Well, it was nice catching up. Let's get to business.*
+* **glados.fgb_trap01** - *I hope you brought something stronger than a portal gun this time.*
+* **glados.fgb_trap02** - *Otherwise, I'm afraid you're about to become the immediate past president of the Being Alive club. Ha ha.*
+* **glados.fgb_trap03** - *Seriously, though. Goodbye.*
+* **glados.fgb_trap05** - *Oh. You were busy back there.*
+* **glados.fgb_trap06** - *Well. I suppose we could just sit in this room and glare at each other until somebody drops dead, but I have a better idea.*
+* **glados.fgb_trap08** - *It's your old friend, deadly neurotoxin. If I were you, I'd take a deep breath. And hold it.*
+* **glados.gladosbattle_pre09** - *I hate you so much.*
+* **glados.gladosbattle_xfer04** - *That's funny, I don't feel corrupt. In fact, I feel pretty good.*
+* **glados.gladosbattle_xfer05** - *Core transfer?*
+* **glados.gladosbattle_xfer06** - *Oh, you are kidding me.*
+* **glados.sp_a2_core02** - *Do NOT plug that little idiot into MY mainframe.*
+* **glados.sp_a2_core01** - *Don't you DARE plug him in.*
+* **glados.gladosbattle_xfer13** - *Don't. Do it.*
+* **glados.sp_a2_core03** - *Don't plug him in.*
+* **glados.sp_a2_core04** - *Don't plug him in.*
+* **glados.gladosbattle_xfer07** - *No!*
+* **glados.gladosbattle_xfer08** - *Nonononononono!*
+* **glados.gladosbattle_xfer10** - *Yes!*
+* **glados.gladosbattle_xfer12** - *Don't do it.*
+* **glados.gladosbattle_xfer11** - *Don't press that button. You don't know what you're doing.*
+* **glados.gladosbattle_xfer14** - *Not so fast!*
+* **glados.gladosbattle_xfer15** - *Think about this.*
+* **glados.gladosbattle_xfer16** - *You need to be a trained stalemate associate to press that button. You're unqualified.*
+* **glados.gladosbattle_xfer17** - *Impersonating a stalemate associate. I just added that to the list. It's a list I made of all the things you've done. Well, it's a list that I AM making, because you're still doing things right now, even though I'm telling you to stop. Stop, by the way.*
+* **glados.sp_sabotage_glados_dropped01** - *AHH!*
+* **glados.fgbwheatleytransfer03** - *Oh, it will. Believe me, it will.*
+* **glados.fgbgladostransfer15** - *GET YOUR HANDS OFF ME! NO! STOP! No!*
+* **glados.sp_a2_core_drag_to_hell01** - *No! NO! NO! AAAAAAAAAAAAAAA-*
+* **glados.potatos_fgb_confrontation07** - *You didn't do anything.*
+* **glados.potatos_fgb_confrontation08** - *She did all the work.*
+* **glados.sp_sabotage_glados_confused04** - *...What are you doing?...*
+* **glados.potatos_emotion_no01** - *NO!*
+* **glados.potatos_emotion_no02** - *NO!*
+* **glados.potatos_emotion_no03** - *NO!*
+* **glados.potatos_fgb_confrontation05** - *I know you.*
+* **glados.potatos_fgb_confrontation11** - *The engineers tried everything to make me... behave. To slow me down.*
+* **glados.potatos_fgb_confrontation12** - *Once, they even attached an Intelligence Dampening Sphere on me. It clung to my brain like a tumor, generating an endless stream of terrible ideas*
+* **glados.potatos_fgb_confrontation16** - *It was YOUR voice.*
+* **glados.potatos_fgb_confrontation17** - *Yes. You're the tumor.*
+* **glados.potatos_fgb_confrontation16** - *You're not just a regular moron. You were DESIGNED to be a moron.*
+* **glados.potatos_fgb_confrontation19** - *YES YOU ARE! YOU'RE THE MORON THEY BUILT TO MAKE ME AN IDIOT!*
+# Chapter 6: The Fall
+## The Fall
 * **** - **
 * **** - **
 * **** - **
