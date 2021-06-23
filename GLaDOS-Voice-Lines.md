@@ -49,6 +49,38 @@
 * **glados.testchambermisc12** - *Waddle over to the elevator and we'll continue the testing.*
 ## GLaDOS Test Chamber 5
 
+* **glados.faith_plate_intro01** - *This next test involves the Aperture Science Aerial Faith Plate. It was part of an initiative to investigate how well test subjects could solve problems when they were catapulted into space. Results were highly informative: They could not. Good luck!*
+* **glados.sp_a2_catapult01** - *Here's an interesting fact: you're not breathing real air. It's too expensive to pump this far down. We just take carbon dioxide out of a room, freshen it up a little, and pump it back in. So you'll be breathing the same room full of air for the rest of your life. I thought that was interesting.*
+## GLaDOS Test Chamber 6
+
+* **glados.sp_catapult_intro_completion01** - *Let's see what the next test is. Oh. Advanced Aerial Faith Plates.*
+* **glados.sp_trust_fling_entry01** - *Well. Have fun soaring through the air without a care in the world.*
+* **glados.sp_trust_fling_entry02** - **I* have to go to the wing that was made entirely of glass and pick up fifteen acres of broken glass. By myself.*
+* **glados.sp_a2_trust_fling01** - *Oh, sorry. I'm still cleaning out the test chambers.*
+* **glados.sp_a2_trust_fling02** - *So sometimes there's still trash in them. Standing around. Smelling, and being useless.*
+* **glados.sp_a2_trust_fling03** - *Try to avoid the garbage hurtling towards you.*
+* **glados.sp_a2_trust_fling04** - *You don't have to test with the garbage. It's garbage.*
+* **glados.faithplategarbage06** - *Press the button again.*
+* **glados.sp_a2_trust_fling06** - *Remember before when I was talking about smelly garbage standing around being useless? That was a metaphor. I was actually talking about you. And I'm sorry. You didn't react at the time, so I was worried it sailed right over your head. Which would have made this apology seem insane. That's why I had to call you garbage a second time just now.*
+## GLaDOS Test Chamber 7
+
+* **glados.sp_paint_jump_wall_jumps01** - *Did you know that people with guilty consciences are more easily startled by loud noise--[train horn]--*
+* **glados.sp_paint_jump_wall_jumps02** - *I'm sorry, I don't know why that went off. Anyway, just an interesting science fact.*
+* **glados.fizzlecube01** - *Oh. Did I accidentally fizzle that before you could complete the test? I'm sorry.*
+* **glados.fizzlecube03** - *Go ahead and grab another one.*
+* **glados.fizzlecube05** - *Oh. No. I fizzled that one too.*
+* **glados.fizzlecube06** - *Oh well. We have warehouses FULL of the things. Absolutely worthless. I'm happy to get rid of them.*
+* **glados.sp_a2_pit_flings03** - *Every test chamber is equipped with an emancipation grill at its exit, so that test subjects can't smuggle test objects out of the test area. This one is broken.*
+* **glados.sp_a2_pit_flings02** - *Don't take anything with you.*
+* **glados.sp_a2_pit_flings_future_starter01** - *Uh oh. You're stranded. Let's see if the cube will try to help you escape. Actually, so that we're not here all day, I'll just cut to the chase: It won't. Any feelings you think it has for you are simply byproducts of your sad, empty life.*
+* **glados.sp_a2_pit_flings_future_starter02** - *Anyway, here's a new cube for you to project your deranged loneliness onto.*
+* **glados.sp_a2_pit_flings06** - *I think that one was about to say 'I love you.' They ARE sentient, of course. We just have a LOT of them.*
+
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
 * **** - **
 * **** - **
 * **** - **
