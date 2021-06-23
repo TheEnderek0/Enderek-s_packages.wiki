@@ -75,11 +75,15 @@
 * **glados.sp_a2_pit_flings_future_starter01** - *Uh oh. You're stranded. Let's see if the cube will try to help you escape. Actually, so that we're not here all day, I'll just cut to the chase: It won't. Any feelings you think it has for you are simply byproducts of your sad, empty life.*
 * **glados.sp_a2_pit_flings_future_starter02** - *Anyway, here's a new cube for you to project your deranged loneliness onto.*
 * **glados.sp_a2_pit_flings06** - *I think that one was about to say 'I love you.' They ARE sentient, of course. We just have a LOT of them.*
+## GLaDOS Test Chamber 8
 
-* **** - **
-* **** - **
-* **** - **
-* **** - **
+* **glados.sp_a2_fizzler_intro01** - *This next test involves emancipation grills. Remember? I told you about them in the last test area, that did not have one.*
+* **glados.sp_a2_fizzler_intro04** - *Ohhh, no. The turbines again. I have to go. Wait. This next test DOES require some explanation. Let me give you the fast version.*
+* **glados.sp_a2_fizzler_intro05** - *[fast gibberish]*
+* **glados.sp_a2_fizzler_intro06** - *There. If you have any questions, just remember what I said in slow motion. Test on your own recognizance, I'll be right back.*
+# Chapter 3: The Return
+## GLaDOS Test Chamber 9
+
 * **** - **
 * **** - **
 * **** - **
