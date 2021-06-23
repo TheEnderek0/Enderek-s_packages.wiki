@@ -33,9 +33,10 @@
 * **glados.sp_laser_redirect_intro_entry03** - *Which involves deadly lasers and how test subjects react when locked in a room with deadly lasers.*
 * **glados.sp_a2_laser_intro_ending02** - *Not bad. I forgot how good you are at this. You should pace yourself, though. We have A LOT of tests to do.*
 ## GLaDOS Test Chamber 2
-* **** - **
-* **** - **
-* **** - **
+* **glados.sp_a2_laser_stairs_intro02** - *This next test involves discouragement redirection cubes. I'd just finished building them before you had your, well, episode. So now we'll both get to see how they work.*
+* **glados.sp_a2_laser_stairs_intro03** - *There should be one in the corner.*
+* **glados.sp_laser_powered_lift_completion02** - *Well done. Here come the test results: You are a horrible person. I'm serious, that's what it says: A horrible person. We weren't even testing for that.*
+## GLaDOS Test Chamber 3
 * **** - **
 * **** - **
 * **** - **
