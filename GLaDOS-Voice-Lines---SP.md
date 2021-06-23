@@ -335,28 +335,37 @@ GLaDOS Test Chamber 15
 * **glados.potatos_sp_a4_tb_wall_button_outro01** - *It's happening sooner than I expected.*
 * **glados.potatos_arttherapysupertests09** - *I'm sure we'll be fine.*
 ## Wheatley Test Chamber 4
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
+
+* **glados.potatos_a4_nothing01** - *It's probably nothing. Keep testing while I look for a way out.*
+* **glados.potatos_sp_a4_tb_polarity_so03** - *And...?*
+* **glados.potatos_sp_a4_tb_polarity_so02** - *What, exactly, is wrong with being adopted?*
+* **glados.potatos_sp_a4_tb_polarity_so05** - *[Whispered] For the record: You ARE adopted, and that's TERRIBLE.*
+* **glados.potatos_sp_a4_tb_polarity_so06** - *But just work with me.*
+* **glados.potatos_sp_a4_tb_polarity_so10** - *Also: Look at her, you moron. She's not fat.*
+* **glados.potatos_sp_a4_tb_polarity_moron_push02** - *I might have pushed that moron thing a little too far this time.*
+## Wheatley Test Chamber 5
+
+* **glados.potatos_sp_a4_speed_tb_catch_trouble03** - *Ohhhh, now he's playing classical music.*
+* **glados.potatos_sp_a4_speed_tb_catch_trouble07** - *Yes.*
+* **glados.potatos_sp_a4_tb_polarity_resistance02** - *The body he's squatting in - MY body - has a built-in euphoric response to testing. Eventually you build up a resistance to it, and it can get a little... unbearable. Unless you have the mental capacity to push past it.*
+* **glados.potatos_sp_a4_tb_polarity_resistance04** - *It didn't matter to me - I was in it for the science. Him, though...*
+## Wheatley Test Chamber 6
+
+* **glados.potatos_sp_a4_speed_tb_catch_trouble01** - *If he's not getting his solution euphoria, we could be in a lot of trouble.*
+* **glados.potatos_sp_a4_stop_the_box_whisper02** - *It won't.*
+* **glados.potatos_sp_a4_stop_the_box_whisper03** - *Nothing. Nothing.*
+* **glados.potatos_sp_a4_stop_the_box_whisper05** - *He's taking us right TO him! This is PERFECT.*
+## Wheatley Test Chamber 11
+
+* **glados.potatos_sp_a4_laser_catapult_start01** - *I think he's getting desperate.*
+* **glados.potatos_sp_a4_tb_wall_button_did_stockpile02** - *This is not good.*
+* **glados.potatos_a4_misc_resistance02** - *Remember when I told you that he was specifically designed to make bad decisions? Because I think he's decided not to maintain any of the crucial functions required to keep this facility from exploding.*
+## Wheatley Test Chamber 12
+
+* **glados.potatos_sp_a4_misc_lift01** - *Oh, my facility.*
+* **glados.potatos_sp_a4_laser_platform_destruct01** - *This place is self-destructing, you idiot!*
+* **glados.potatos_sp_a4_misc_lift02** - *After seeing what he's done to my facility -- after we take over again -- is it alright if I kill him?*
+* **glados.potatos_a4_wegetit01** - *Yes, thanks. We get it.*
 * **** - **
 * **** - **
 * **** - **
