@@ -375,37 +375,52 @@ GLaDOS Test Chamber 15
 # Chapter 9: The Part Where He Kills You
 ## Wheatley Test Chamber 17/The trap
 
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
+* **glados.potatos_sp_a4_laser_platform_start01** - *We're running out of time...*
+* **glados.potatos_sp_a4_laser_finale01** - *I think I can break us out of here in the next chamber. Just play along.*
+* **glados.potatos_wheatleys_trap01** - *Okay, credit where it's due: for a little idiot built specifically to come up with stupid, unworkable plans, that was a pretty well laid trap*
+* **glados.potatos_wheatleys_trap02** - *Oh no. He found the cooperative testing initiative. It's... something I came up to phase out human testing just before you escaped.*
+* **glados.potatos_wheatleys_trap05** - *It wasn't anything personal. Just... you know. You DID kill me. Fair's fair.*
+* **glados.potatos_sp_a4_finale01_kills_us01** - *Agghh!*
+* **glados.potatos_sp_a4_finale01_kills_us02** - *Well. This is the part where he kills us.*
+## That Part
+
+* **glados.potatos_sp_a4_finale01_deathtrap01** - *Hold on. Couldn't we just use that conversion gel?*
+* **glados.potatos_sp_a4_finale01_deathtrap02** - *Conversion gel. It's dripping out of that pipe there.*
+* **glados.potatos_sp_a4_finale01_deathtrap03** - *Yes it is! We can use it to get out of here!*
+* **glados.potatos_sp_a4_finale01_deathtrap07** - *Then we'd come and find you. And rip your gross little stupid sphere body out of MY body, and put me back in.*
+* **glados.potatos_sp_a4_finale01_cameback02** - *You really do have brain damage, don't you?*
+* **glados.potatos_sp_a4_finale01_cameback01** - *I can't believe you came back.*
+## Turret Trap
+
+* **glados.potatos_sp_a4_finale2_itsatrap01** - *Okay, yes, it's a trap. But it's only way through. Let's just do it.*
+## Bombs intro
+
+* **glados.potatos_sp_a4_misc_lift04** - *Crushing's too good for him. First he'll spend a year in the incinerator. Year two: Cryogenic refrigeration wing. Then TEN years in the chamber I built where all the robots scream at you. THEN I'll kill him.*
+## Pre-lair
+
+* **glados.potatos_sp_a4_finale3_speech01** - *Oh my god. What has he done to this place?*
+* **glados.potatos_sp_a4_finale3_tbeam01** - *You know, I'm not stupid. I realize you don't want to put me back in charge.*
+* **glados.potatos_sp_a4_finale3_tbeam05** - *You think I'll betray you. And on any other day, you'd be right.*
+* **glados.potatos_sp_a4_finale3_tbeam07** - *The scientists were always hanging cores on me to regulate my behavior. I've heard voices all my life. But now I hear the voice of a conscience, and it's terrifying, because for the first time it's my voice.*
+* **glados.potatos_sp_a4_finale3_tbeam09** - *I'm being serious, I think there's something really wrong with me.*
+## Corrupted Cores
+
+* **glados.potatos_sp_a4_finale4_intro02** - *Corrupted cores! We're in luck.*
+* **glados.potatos_sp_a4_finale4_intro05** - *You find a way to stun him, I'll send you a core, and then you attach it to him. If we do it a few times, he might become corrupt enough for another core transfer.*
+## Pre-final battle
+
+* **glados.potatos_sp_a4_finale4_plugmein01** - *Plug me in, and I'll take you up.*
+* **glados.potatos_sp_a4_finale4_plugmein03** - *Plug me in, we're running out of time.*
+* **glados.potatos_sp_a4_finale4_plugmein05** - *Go ahead, plug me in.*
+* **glados.potatos_a4_newrevenge01** - *Look, even if you think we're still enemies, we're enemies with a common interest: Revenge.*
+* **glados.potatos_sp_a4_finale3_tbeam11** - *You like revenge, right? Everybody likes revenge. Well, let's go get some.*
+## Final Battle0
+
+* **glados.potatos_sp_a4_finale4_corenags03** - *Good work! I'm delivering the first core up near the catwalk!*
+* **glados.potatos_sp_a4_finale4_corenags05** - *Grab it and attach it to him!*
+* **glados.potatos_sp_a4_finale4_corenags09** - *Okay, great! Here comes another core!*
+* **glados.potatos_sp_a4_finale4_corenags15** - *Here's another core! This one should do it!*
+## Stalemate Button
 * **** - **
 * **** - **
 * **** - **
