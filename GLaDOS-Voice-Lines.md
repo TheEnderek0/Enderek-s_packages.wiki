@@ -20,3 +20,23 @@
 * **glados.sp_incinerator_01_08** - *Once testing starts, I'm required by protocol to keep interaction with you to a minimum. Luckily, we haven't started testing yet. This will be our only chance to talk.*
 * ** ** - * *
 * ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
+* ** ** - * *
