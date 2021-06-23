@@ -295,38 +295,46 @@ GLaDOS Test Chamber 15
 * **glados.potatos_sp_a3_end_paradox_explanation10** - *Still. It's a better plan than exploding. Marginally.*
 # Chapter 8: The Itch
 ## Frankenturrets
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
+
+* **glados.potatos_recaptureleadin02** - *Try to get us down there. I'll hit him with a paradox.*
+* **glados.potatos_sp_a4_intro_start03** - *Solve his puzzle for him. When he comes back, I'll hit him with a paradox.*
+* **glados.potatos_paradox01** - *Hey! Moron!*
+* **glados.potatos_sp_a4_intro_paradox03** - *Alright. Paradox time.*
+* **glados.potatos_sp_a4_intro_paradox04** - *This. Sentence. Is. FALSE don't think about it don't think about it...*
+* **glados.potatos_sp_a4_intro_paradox07** - *It's a paradox! There IS no answer.*
+* **glados.potatos_a4_intro_back_in_body01** - *Look!*
+* **glados.potatos_a4_intro_back_in_body03** - *This place is going to blow up if I don't get back in my body!*
+* **glados.potatos_sp_a4_intro_uhoh02** - *Uh oh.*
+* **glados.potatos_sp_a4_intro_uhoh03** - *I think we're in trouble.*
+* **glados.potatos_sp_a4_intro_outro02** - *Alright. So my paradox idea didn't work.*
+* **glados.potatos_a4_intro_outro_killed_me01** - *And it almost killed me.*
+* **glados.potatos_sp_a4_tb_intro_start01** - *Luckily, by the looks of things he knows as much about test building as he does about logical contradictions.*
+## Wheatley Test Chamber 1
+
+* **glados.potatos_sp_a4_tb_intro_start02** - *It shouldn't be hard to stay alive long enough to find him.*
+* **glados.potatos_newtests05** - *This is one of MY tests!*
+* **glados.potatos_sp_a4_tb_intro_outro01** - *Okay, so the bad news is the tests are MY tests now. So they can kill us.*
+* **glados.potatos_sp_a4_tb_intro_outro04** - *The good news is... well, none so far, to be honest. I'll get back to you on that.*
+## Wheatley Test Chamber 2
+
+* **glados.potatos_pickups08** - *I'd love to help you solve the tests. But I can't.*
+* **glados.potatos_sp_a4_tb_trust_drop_start09** - *Sorry.*
+* **glados.potatos_sp_a4_tb_trust_drop_start07** - *You're on your own.*
+* **glados.potatos_sp_a4_tb_trust_drop_why02** - *And that's why I can't help you solve these tests.*
+* **glados.potatos_sp_a4_tb_trust_drop_thanks02** - *Thanks!*
+* **glados.potatos_sp_a4_tb_trust_drop_thanks03** - *All we had to do was pull that lever.*
+* **glados.potatos_sp_a4_tb_trust_drop_thanks04** - *Heh heh heh heh heh...*
+* **glados.potatos_sp_a4_tb_trust_drop_thanks05** - *I know we're in a lot of trouble and probably about to die.*
+* **glados.potatos_sp_a4_tb_trust_drop_thanks07** - *But that was worth it.*
+## Wheatley Test Chamber 3
+
+* **glados.potatos_sp_a4_tb_wall_button_start02** - *I thought of some good news. He's going to run out of test chambers eventually. I never stockpiled them.*
+* **glados.potatos_sp_a4_tb_wall_button_did_stockpile01** - *Skeletons.' Right, I guess I DID stockpile some tests.*
+* **glados.potatos_sp_a4_tb_wall_button_did_stockpile03** - *Just as mementos, though...*
+* **glados.potatos_sp_a4_intro_uhoh01** - *Oh no...*
+* **glados.potatos_sp_a4_tb_wall_button_outro01** - *It's happening sooner than I expected.*
+* **glados.potatos_arttherapysupertests09** - *I'm sure we'll be fine.*
+## Wheatley Test Chamber 4
 * **** - **
 * **** - **
 * **** - **
