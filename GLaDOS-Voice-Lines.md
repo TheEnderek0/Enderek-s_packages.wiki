@@ -127,6 +127,115 @@ GLaDOS Test Chamber 15
 * **glados.testchambermisc24** - *[hums 'For He's A Jolly Good Fellow']*
 ## GLaDOS Test Chamber 17
 
+* **glados.testchambermisc39** - *It says this next test was designed by one of Aperture's Nobel prize winners. It doesn't say what the prize was for. Well, I know it wasn't for Being Immune To Neurotoxin.*
+* **glados.testchambermisc33** - *I'll bet you think I forgot about your surprise. I didn't. In fact, we're headed to your surprise right now. After all these years. I'm getting choked up just thinking about it.*
+# Chapter 4: The Surprise
+## GLaDOS Test Chamber 18
+
+* **glados.testchambermisc34** - *Initiating surprise in three... two... one.*
+* **glados.testchambermisc35** - *I made it all up.*
+* **glados.testchambermisc41** - *Surprise.*
+* **glados.sp_a2_column_blocker01** - *Oh come on... If it makes you feel any better, they abandoned you at birth, so I very seriously doubt they'd even want to see you.*
+* **glados.sp_a2_column_blocker03** - *I feel awful about that surprise. Tell you what, let's give your parents a call right now. [phone ringing] The birth parents you are trying to reach do not love you. Please hang up. [Dial tone]*
+* **glados.sp_a2_column_blocker04** - *Oh, that's sad. But impressive. Maybe they worked at the phone company.*
+## GLaDOS Test Chamber 19
+
+* **glados.sp_a2_column_blocker05** - *Well, you know the old formula: Comedy equals tragedy plus time. And you have been asleep for a while. So I guess it's actually pretty funny when you do the math.*
+* **glados.sp_a2_dilemma01** - *I thought about our dilemma, and I came up with a solution that I honestly think works out best for one of both of us.*
+## GLaDOS Test Chamber 20
+
+* **glados.a2_triple_laser01** - *Federal regulations require me to warn you that this next test chamber... is looking pretty good.*
+* **glados.a2_triple_laser02** - *That's right. The facility is completely operational again.*
+* **glados.a2_triple_laser03** - *I think these test chambers look even better than they did before. It was easy, really. You just have to look at things objectively, see what you don't need anymore, and trim out the fat.*
+
+## GLaDOS Test Chamber 21/Escape from GLaDOS
+
+* **glados.sp_a2_bts1_intro01** - *I've got a surprise for you after this next test. Not a fake, tragic surprise like last time. A real surprise, with tragic consequences. And real confetti this time. The good stuff. Our last bag. Part of me's going to miss it, I guess-but at the end of the day it was just taking up space.*
+* **glados.jailbreak10** - *What's going on? Who turned off the lights?*
+* **glados.jailbreak09** - *Look - metal ball, I CAN hear you.*
+* **glados.jailbreakfaketest01** - *The irony is that you were almost at the last test.*
+* **glados.jailbreakfaketest03** - *Here it is. Why don't you just do it? Trust me, it's an easier way out than whatever asinine plan your friend came up with.*
+* **glados.jailbreakfaketest05** - *Oh, look. There's a deer! You probably can't see it. Get closer.*
+# Chapter 5: The Escape
+## GLaDOS' Chamber
+
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
 * **** - **
 * **** - **
 * **** - **
