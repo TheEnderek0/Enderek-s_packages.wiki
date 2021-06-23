@@ -206,39 +206,40 @@ GLaDOS Test Chamber 15
 * **glados.potatos_fgb_confrontation19** - *YES YOU ARE! YOU'RE THE MORON THEY BUILT TO MAKE ME AN IDIOT!*
 # Chapter 6: The Fall
 ## The Fall
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
+* **glados.potatos_sp_a3_00_fall05** - *Oh. Hi.*
+* **glados.potatos_sp_a3_00_fall03** - *So. How are you holding up?*
+* **glados.potatos_longfall_speech03** - *BECAUSE I'M A POTATO.*
+* **glados.potatos_sp_a3_00_fall18** - *[clap clap clap]*
+* **glados.potatos_sp_a3_00_fall20** - *Oh, good. My slow clap processor made it into this thing. So we have that.*
+* **glados.potatos_sp_a3_00_fall09** - *Since it doesn't look like we're going anywhere... Well, we are going somewhere. Alarmingly fast, actually. But since we're not busy other than that, here's a couple of facts.*
+* **glados.potatos_sp_a3_00_fall11** - *He's not just a regular moron. He's the product of the greatest minds of a generation working together with the express purpose of building the dumbest moron who ever lived. And you just put him in charge of the entire facility.*
+* **glados.potatos_sp_a3_00_fall19** - *[clap clap]*
+* **glados.potatos_sp_a3_00_fall12** - *Good, that's still working.*
+* **glados.potatos_sp_a3_00_fall14** - *Hey, just in case this pit isn't actually bottomless, do you think maybe you could unstrap one of those long fall boots of yours and shove me into it?*
+* **glados.potatos_sp_a3_00_fall15** - *Just remember to land on one foot...*
+## Old Aperture Office bird nest
+
+* **glados.potatos_sp_a3_reunion_intro04** - *Say, you're good at murder. Could you - ow - murder this bird for me?*
+* **glados.potatos_a3_reunion_intro05** - *ow*
+* **glados.potatos_a3_reunion_intro06** - *ow*
+* **glados.potatos_a3_reunion_intro07** - *ow*
+* **glados.potatos_a3_reunion_intro08** - *No, wait. Just kill it and we'll call things even between us. No hard feelings.*
+* **glados.potatos_a3_reunion_intro09** - *Please get it off me.*
+* **glados.potatos_a3_reunion_intro10** - *It's eating me.*
+* **glados.potatos_a3_reunion_intro11** - *Just get it off me...*
+* **glados.potatos_a3_reunion_intro12** - *Ow. I hate this bird.*
+* **glados.potatos_sp_a3_reunion_thanks03** - *Oh! Thanks.*
+* **** - *Did you feel that? That idiot doesn't know what he's doing up there. This whole place is going to explode in a few hours if somebody doesn't disconnect him.*
+* **** - *I can't move. And unless you're planning to saw your own head off and wedge it into my old body, you're going to need me to replace him. We're at an impasse.*
+* **** - *So what do you say? You carry me up to him and put me back into my body, and I stop us from blowing up and let you go.*
+* **** - *No tricks. This potato only generates 1.1 volts of electricity. I literally do not have the energy to lie to you.*
+* **** - *Even if I am lying, what do you have to lose? You're going to die either way.*
+* **** - *Look, I don't like this any more than you do. In fact, I like it less because I'm the one who got partially eaten by a bird.*
+* **** - *I think I hear the bird! Pick me up!*
+* **** - *Listen to me. We had a lot of fun testing and antagonizing each other, and, yes, sometimes it went too far. But we're off the clock now. It's just us talking. Like regular people. And this is no joke - we are in deep trouble.*
+* **** - *OW! You stabbed me! What is WRONG with yo-WhoOOAAahhh. Hold on. Do you have a multimeter? Nevermind. The gun must be part magnesium... It feels like I'm outputting an extra half a volt. Keep an eye on me: I'm going to do some scheming. Here I g-[BZZZ!]*
+* **** - *Woah! Where are we? How long have I been out?*
+* **** - *That extra half volt helps but it isn't going to power miracles. If I think too hard, I'm going to fry this potato before we get a chance to burn up in the atomic fireball that little idiot is going- [bzzpt]*
 * **** - **
 * **** - **
 * **** - **
