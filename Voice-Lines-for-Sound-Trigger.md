@@ -1,14 +1,13 @@
 
 ***
-### Here you can find voiceline sound names for use in Sound Trigger.
-
-The syntax goes:
-(Sound Name) (copy and paste it)
-(what)
+# Here you can find voiceline sound names for use in Sound Trigger.
+# Syntax:
+## (Name of the sound) Copy and paste it into BEE2
+### (Voiceline)
 
 ***
 
-## Great thanks to contributors for helping to document sounds!>
+## Great thanks to contributors for helping to document sounds!
 
 # Sound list:
 
