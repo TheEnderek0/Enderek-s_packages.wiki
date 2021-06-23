@@ -1,3 +1,3 @@
 # Home
 * [Pneumatic Diversity Vent Droppers](https://github.com/TheEnderek0/Enderek-s_packages/wiki/Pneumatic-Diversity-Vent-Dropper)
-* Sound library for Sound Trigger
+* [Sound library for Sound Trigger](https://github.com/TheEnderek0/Enderek-s_packages/wiki/Voice-Lines-for-Sound-Trigger)
