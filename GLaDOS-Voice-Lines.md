@@ -37,13 +37,18 @@
 * **glados.sp_a2_laser_stairs_intro03** - *There should be one in the corner.*
 * **glados.sp_laser_powered_lift_completion02** - *Well done. Here come the test results: You are a horrible person. I'm serious, that's what it says: A horrible person. We weren't even testing for that.*
 ## GLaDOS Test Chamber 3
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
+
+* **glados.sp_a2_dual_lasers_intro01** - *Don't let that 'horrible person' thing discourage you. It's just a data point. If it makes you feel any better, science has now validated your birth mother's decision to abandon you on a doorstep.*
+* **glados.sp_laser_redirect_intro_completion01** - *Congratulations. Not on the test.*
+* **glados.sp_laser_redirect_intro_completion03** - *Most people emerge from suspension terribly undernourished. I want to congratulate you on beating the odds and somehow managing to pack on a few pounds.*
+## GLaDOS Test Chamber 4
+
+* **glados.sp_laser_over_goo_entry01** - *One moment.*
+* **glados.sp_a2_laser_over_goo_intro01** - *You're navigating these test chambers faster than I can build them. So feel free to slow down and... do whatever it is you do when you're not destroying this facility.*
+* **glados.sp_laser_over_goo_completion01** - *I'll give you credit: I guess you ARE listening to me. But for the record: You don't have to go THAT slowly.*
+* **glados.testchambermisc12** - *Waddle over to the elevator and we'll continue the testing.*
+## GLaDOS Test Chamber 5
+
 * **** - **
 * **** - **
 * **** - **
