@@ -84,6 +84,59 @@
 # Chapter 3: The Return
 ## GLaDOS Test Chamber 9
 
+* **glados.sp_catapult_fling_sphere_peek_failureOne01** - *Well, I'm back. The Aerial Faith Plate in here is sending a distress signal.*
+* **glados.sp_catapult_fling_sphere_peek_failureOne02** - *You broke it, didn't you.*
+* **glados.sp_catapult_fling_sphere_peek_failureOne03** - *There. Try it now.*
+* **glados.sp_catapult_fling_sphere_peek_failureTwo01** - *Hmm. This Plate must not be calibrated to someone of your... generous... ness. I'll add a few zeros to the maximum weight.*
+* **glados.sp_catapult_fling_sphere_peek_failureTwo02** - *You look great, by the way. Very healthy.*
+* **glados.sp_catapult_fling_sphere_peek_failureTwo03** - *Try it now.*
+* **glados.sp_catapult_fling_sphere_peek_failureThree01** - *You seem to have defeated its load-bearing capacity. Well done. I'll just lower the ceiling.*
+* **glados.sp_catapult_fling_sphere_peek_completion01** - *Look at you. Sailing through the air majestically. Like an eagle. Piloting a blimp.*
+## GLaDOS Test Chamber 10
+
+* **glados.sp_a2_ricochet01** - *Enjoy this next test. I'm going to go to the surface. It's a beautiful day out. Yesterday I saw a deer. If you solve this next test, maybe I'll let you ride an elevator all the way up to the break room, and I'll tell you about the time I saw a deer again.*
+* **glados.testchambermisc27** - *Well, you passed the test. I didn't see the deer today. I did see some humans. But with you here I've got more test subjects than I'll ever need.*
+## GLaDOS Test Chamber 11
+
+* **glados.sp_a2_bridge_intro01** - *These bridges are made from natural light that I pump in from the surface. If you rubbed your cheek on one, it would be like standing outside with the sun shining on your face. It would also set your hair on fire, so don't actually do it.*
+* **glados.sp_a2_bridge_intro03** - *Excellent! You're a predator and these tests are your prey. Speaking of which, I was researching sharks for an upcoming test. Do you know who else murders people who are only trying to help them?*
+* **glados.sp_a2_bridge_intro04** - *Did you guess 'sharks'? Because that's wrong. The correct answer is 'nobody.' Nobody but you is that pointlessly cruel.*
+## GLaDOS Test Chamber 12
+
+* **glados.sp_a2_bridge_the_gap01** - *Good news. I figured out what to do with all the money I save recycling your one roomful of air. When you die, I'm going to laminate your skeleton and pose you in the lobby. That way future generations can learn from you how not to have your unfortunate bone structure.*
+* **Perfect, the door's malfunctioning. I guess somebody's going to have to repair that too. No, don't get up. I'll be right back. Don't touch anything.** - *glados.sp_trust_fling_sphereinterrupt01*
+* **glados.sp_sphere_2nd_encounter_entryTwo01** - *I went and spoke with the door mainframe. Let's just say he won't be... well, living anymore. Anyway, back to testing.*
+* **glados.testchambermisc19** - *Well done. In fact, you did so well, I'm going to note this on your file, in the commendations section. Oh, there's lots of room here. 'Did.... well. ... Enough.*
+## GLaDOS Test Chamber 13
+
+* **glados.turret_intro01** - *This next test involves turrets. You remember them, right? They're the pale spherical things that are full of bullets. Oh wait. That's you in five seconds. Good luck.*
+## GLaDOS Test Chamber 14
+
+* **glados.testchambermisc21** - *To maintain a constant testing cycle, I simulate daylight at all hours and add adrenal vapor to your oxygen supply. So you may be confused about the passage of time. The point is, yesterday was your birthday. I thought you'd want to know.*
+* **glados.testchambermisc23** - *You know how I'm going to live forever, but you're going to be dead in sixty years? Well, I've been working on a belated birthday present for you. Well... more of a belated birthday medical procedure. Well. Technically, it's a medical EXPERIMENT. What's important is, it's a present.*
+GLaDOS Test Chamber 15
+
+* **glados.sp_a2_turret_intro01** - *That jumpsuit you're wearing looks stupid. That's not me talking, it's right here in your file. On other people it looks fine, but right here a scientist has noted that on you it looks 'stupid.*
+* **glados.turret_intro03** - *Well, what does a neck-bearded old engineer know about fashion? He probably - Oh, wait. It's a she. Still, what does she know? Oh wait, it says she has a medical degree. In fashion! From France!*
+* **glados.testchambermisc30** - *I'm going through the list of test subjects in cryogenic storage. I managed to find two with your last name. A man and a woman. So that's interesting. It's a small world.*
+* **glados.sp_a2_turret_blocker_future_starter01** - *Oops. You trapped yourself. I guess that's it then. Thanks for testing. You may as well lie down and get acclimated to the being dead position.*
+* **glados.sp_a2_turret_blocker_future_starter02** - *I'm kidding. Not about you trapping yourself, though. That really happened. Here, I'll lower the glass. Go on... Finish the test.*
+## GLaDOS Test Chamber 16
+
+* **glados.testchambermisc31** - *I have a surprise waiting for you after this next test. Telling you would spoil the surprise, so I'll just give you a hint: It involves meeting two people you haven't seen in a long time.*
+* **glados.testchambermisc24** - *[hums 'For He's A Jolly Good Fellow']*
+## GLaDOS Test Chamber 17
+
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
 * **** - **
 * **** - **
 * **** - **
