@@ -9,6 +9,7 @@
 * **glados.CHELLGLADOSWAKEUP06** - *Okay. Look. We both said a lot of things that you're going to regret. But I think we can put our differences behind us. For science. You monster.*
 * **glados.wakeup_outro01** - *I will say, though, that since you went to all the trouble of waking me up, you must really, really love to test.*
 * **glados.wakeup_outro02** - *I love it too. There's just one small thing we need to take care of first.*
+## Incinerator/Portal Gun
 * ** ** - * *
 * ** ** - * *
 * ** ** - * *
