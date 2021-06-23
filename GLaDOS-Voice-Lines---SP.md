@@ -229,17 +229,19 @@ GLaDOS Test Chamber 15
 * **glados.potatos_a3_reunion_intro11** - *Just get it off me...*
 * **glados.potatos_a3_reunion_intro12** - *Ow. I hate this bird.*
 * **glados.potatos_sp_a3_reunion_thanks03** - *Oh! Thanks.*
-* **** - *Did you feel that? That idiot doesn't know what he's doing up there. This whole place is going to explode in a few hours if somebody doesn't disconnect him.*
-* **** - *I can't move. And unless you're planning to saw your own head off and wedge it into my old body, you're going to need me to replace him. We're at an impasse.*
-* **** - *So what do you say? You carry me up to him and put me back into my body, and I stop us from blowing up and let you go.*
-* **** - *No tricks. This potato only generates 1.1 volts of electricity. I literally do not have the energy to lie to you.*
-* **** - *Even if I am lying, what do you have to lose? You're going to die either way.*
-* **** - *Look, I don't like this any more than you do. In fact, I like it less because I'm the one who got partially eaten by a bird.*
-* **** - *I think I hear the bird! Pick me up!*
-* **** - *Listen to me. We had a lot of fun testing and antagonizing each other, and, yes, sometimes it went too far. But we're off the clock now. It's just us talking. Like regular people. And this is no joke - we are in deep trouble.*
-* **** - *OW! You stabbed me! What is WRONG with yo-WhoOOAAahhh. Hold on. Do you have a multimeter? Nevermind. The gun must be part magnesium... It feels like I'm outputting an extra half a volt. Keep an eye on me: I'm going to do some scheming. Here I g-[BZZZ!]*
-* **** - *Woah! Where are we? How long have I been out?*
-* **** - *That extra half volt helps but it isn't going to power miracles. If I think too hard, I'm going to fry this potato before we get a chance to burn up in the atomic fireball that little idiot is going- [bzzpt]*
+* **glados.potatos_a3_reunion_exposition01** - *Did you feel that? That idiot doesn't know what he's doing up there. This whole place is going to explode in a few hours if somebody doesn't disconnect him.*
+* **glados.potatos_a3_reunion_exposition02** - *I can't move. And unless you're planning to saw your own head off and wedge it into my old body, you're going to need me to replace him. We're at an impasse.*
+* **glados.potatos_a3_reunion_exposition03** - *So what do you say? You carry me up to him and put me back into my body, and I stop us from blowing up and let you go.*
+* **glados.potatos_a3_reunion_exposition04** - *No tricks. This potato only generates 1.1 volts of electricity. I literally do not have the energy to lie to you.*
+* **glados.potatos_a3_reunion_exposition05** - *Even if I am lying, what do you have to lose? You're going to die either way.*
+* **glados.potatos_a3_reunion_exposition06** - *Look, I don't like this any more than you do. In fact, I like it less because I'm the one who got partially eaten by a bird.*
+* **glados.potatos_a3_reunion_exposition11** - *I think I hear the bird! Pick me up!*
+* **glados.potatos_a3_reunion_exposition12** - *Listen to me. We had a lot of fun testing and antagonizing each other, and, yes, sometimes it went too far. But we're off the clock now. It's just us talking. Like regular people. And this is no joke - we are in deep trouble.*
+* **glados.potatos_a3_reunion_pickup01** - *OW! You stabbed me! What is WRONG with yo-WhoOOAAahhh. Hold on. Do you have a multimeter? Nevermind. The gun must be part magnesium... It feels like I'm outputting an extra half a volt. Keep an eye on me: I'm going to do some scheming. Here I g-[BZZZ!]*
+* **glados.potatos_a3_reunion_wakeupa01** - *Woah! Where are we? How long have I been out?*
+* **glados.potatos_a3_prometheus_intro01** - *That extra half volt helps but it isn't going to power miracles. If I think too hard, I'm going to fry this potato before we get a chance to burn up in the atomic fireball that little idiot is going- [bzzpt]*
+# Chapter 7: The Reunion
+## First Propulsion Gel Test Chamber
 * **** - **
 * **** - **
 * **** - **
