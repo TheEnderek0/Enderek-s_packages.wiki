@@ -366,10 +366,15 @@ GLaDOS Test Chamber 15
 * **glados.potatos_sp_a4_laser_platform_destruct01** - *This place is self-destructing, you idiot!*
 * **glados.potatos_sp_a4_misc_lift02** - *After seeing what he's done to my facility -- after we take over again -- is it alright if I kill him?*
 * **glados.potatos_a4_wegetit01** - *Yes, thanks. We get it.*
-* **** - **
-* **** - **
-* **** - **
-* **** - **
+## Wheatley Test Chamber 16
+
+* **glados.potatos_newtests07** - *Alright. He's not even trying to be subtle anymore.*
+* **glados.potatos_newtests08** - *Or maybe he still is, in which case, wow, that's kind of sad.*
+* **glados.potatos_newtests09** - *Either way, I get the impression he's trying to kill us.*
+* **glados.potatos_a4_happy01** - *So he's inexplicably happy all of a sudden, even though he should be going out of his mind with test withdrawal. AND he's got a surprise for us. What did he FIND back there?*
+# Chapter 9: The Part Where He Kills You
+## Wheatley Test Chamber 17/The trap
+
 * **** - **
 * **** - **
 * **** - **
