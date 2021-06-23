@@ -1,1 +1,0 @@
-Teleporter is a custom entrance/exit styled on Portal Reloaded teleporter. It is placed on the floor and occupies two voxels above it. 
