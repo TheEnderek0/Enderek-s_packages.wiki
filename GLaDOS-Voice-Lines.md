@@ -27,11 +27,12 @@
 * **glados.sp_a2_intro1_found07** - *But the important thing is you're back. With me. And now I'm onto all your little tricks. So there's nothing to stop us from testing for the rest of your life.*
 * **glados.sp_a2_intro1_found08** - *After that...who knows? I might take up a hobby. Reanimating the dead, maybe.*
 # Chapter 2: The Cold Boot
-
-* **** - **
-* **** - **
-* **** - **
-* **** - **
+## GLaDOS Test Chamber 1
+* **glados.sp_laser_redirect_intro_entry01** - *Sorry about the mess. I've really let the place go since you killed me. By the way, thanks for that.*
+* **glados.sp_laser_redirect_intro_entry02** - *Oh good, that's back online. I'll start getting everything else working while you perform this first simple test.*
+* **glados.sp_laser_redirect_intro_entry03** - *Which involves deadly lasers and how test subjects react when locked in a room with deadly lasers.*
+* **glados.sp_a2_laser_intro_ending02** - *Not bad. I forgot how good you are at this. You should pace yourself, though. We have A LOT of tests to do.*
+## GLaDOS Test Chamber 2
 * **** - **
 * **** - **
 * **** - **
