@@ -24,8 +24,10 @@
 * **glados.sp_a2_intro1_found05** - *You know, if you'd done that to somebody else, they might devote their existence to exacting revenge.*
 * **glados.sp_a2_intro1_found06** - *Luckily I'm a bigger person than that. I'm happy to put this all behind us and get back to work. After all, we've got a lot to do, and only sixty more years to do it. More or less. I don't have the actuarial tables in front of me.*
 * **glados.sp_incinerator_01_13** - *I'll just move that out of the way for you. This place really is a wreck.*
-* **** - **
-* **** - **
+* **glados.sp_a2_intro1_found07** - *But the important thing is you're back. With me. And now I'm onto all your little tricks. So there's nothing to stop us from testing for the rest of your life.*
+* **glados.sp_a2_intro1_found08** - *After that...who knows? I might take up a hobby. Reanimating the dead, maybe.*
+# Chapter 2: The Cold Boot
+
 * **** - **
 * **** - **
 * **** - **
