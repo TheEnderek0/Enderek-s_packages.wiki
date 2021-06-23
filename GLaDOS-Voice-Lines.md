@@ -18,25 +18,29 @@
 * **glados.sp_incinerator_01_05** - *There.*
 * **glados.sp_a2_intro1_found01** - *Good. You have a dual portal device. There should be a way back to the testing area up ahead.*
 * **glados.sp_incinerator_01_08** - *Once testing starts, I'm required by protocol to keep interaction with you to a minimum. Luckily, we haven't started testing yet. This will be our only chance to talk.*
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
-* ** ** - * *
+* **glados.sp_incinerator_01_12** - *Here, let me get that for you.*
+* **glados.sp_incinerator_01_09** - *Do you know the biggest lesson I learned from what you did? I discovered I have a sort of black-box quick-save feature. In the event of a catastrophic failure, the last two minutes of my life are preserved for analysis.*
+* **glados.sp_incinerator_01_10** - *I was able - well, forced really - to relive you killing me. Again and again. Forever.*
+* **glados.sp_a2_intro1_found05** - *You know, if you'd done that to somebody else, they might devote their existence to exacting revenge.*
+* **glados.sp_a2_intro1_found06** - *Luckily I'm a bigger person than that. I'm happy to put this all behind us and get back to work. After all, we've got a lot to do, and only sixty more years to do it. More or less. I don't have the actuarial tables in front of me.*
+* **glados.sp_incinerator_01_13** - *I'll just move that out of the way for you. This place really is a wreck.*
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
