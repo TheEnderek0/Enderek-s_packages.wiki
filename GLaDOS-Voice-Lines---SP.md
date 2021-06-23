@@ -242,13 +242,16 @@ GLaDOS Test Chamber 15
 * **glados.potatos_a3_prometheus_intro01** - *That extra half volt helps but it isn't going to power miracles. If I think too hard, I'm going to fry this potato before we get a chance to burn up in the atomic fireball that little idiot is going- [bzzpt]*
 # Chapter 7: The Reunion
 ## First Propulsion Gel Test Chamber
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
+
+* **glados.potatos_a3_wakeupb03** - *Did anything happen while I was out?*
+* **glados.potatos_sp_a3_speed_ramp_hearcave02** - *Hold on, who-?*
+* **glados.potatos_remembering_caroline03** - *Yes, sir, Mister Johnson...*
+* **glados.potatos_sp_a3_speed_ramp_hearcaroline03** - *Why did I just-Who is that? What the HELL is going on he----?*
+* **glados.potatos_sp_a3_speed_ramp_wakeup01** - *Okay. I guess emotional outbursts require more than one point six volts. Now we know that. We just need to relax. We're still going to find out what the hell's going on here. But calmly.*
+* **glados.potatos_portrait01** - *Those people, in the portrait. They look so familiar...*
+## Second Propulsion Gel Test Chamber
+
+* **glados.potatos_hearcave_b01** - *I swear I know him...*
 * **** - **
 * **** - **
 * **** - **
