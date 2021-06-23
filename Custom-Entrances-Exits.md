@@ -1,1 +1,0 @@
-Here's the guide for custom entrances/exits
