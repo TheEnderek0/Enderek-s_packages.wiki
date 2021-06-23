@@ -16,6 +16,7 @@
 * **glados.sp_incinerator_01_03** - *There it is.*
 * **glados.sp_incinerator_01_04** - *Hold on...*
 * **glados.sp_incinerator_01_05** - *There.*
-* ** ** - * *
+* **glados.sp_a2_intro1_found01** - *Good. You have a dual portal device. There should be a way back to the testing area up ahead.*
+* **glados.sp_incinerator_01_08** - *Once testing starts, I'm required by protocol to keep interaction with you to a minimum. Luckily, we haven't started testing yet. This will be our only chance to talk.*
 * ** ** - * *
 * ** ** - * *
