@@ -252,6 +252,136 @@ GLaDOS Test Chamber 15
 ## Second Propulsion Gel Test Chamber
 
 * **glados.potatos_hearcave_b01** - *I swear I know him...*
+## End of Propulsion Gel testing
+
+* **glados.potatos_caroline_ohmygod02** - *Caroline... why do I know this woman? Did I kill her? Or-*
+* **glados.potatos_caroline_ohmygod04** - *Oh my god.*
+* **glados.potatos_caroline_ohmygod08** - *Look, you're... doing a great job. Can you handle things for yourself for a while? I need to think.*
+## After first Conversion Gel encounter
+
+* **glados.potatos_see_bird01** - *Agh! Bird! Bird! Kill it! It's evil!*
+* **glados.potatos_see_bird02** - *It flew off.*
+* **glados.potatos_see_bird03** - *Good. For him. Alright, back to thinking.*
+## Cave Johnson Lemon Speech
+
+* **glados.potatos_cave_deathspeech_reactions08** - *Yeah.*
+* **glados.potatos_cave_deathspeech_reactions05** - *Yeah!*
+* **glados.potatos_cave_deathspeech_reactions06** - *Yeah!*
+* **glados.potatos_cave_deathspeech_reactions02** - *Yeah, take the lemons...*
+* **glados.potatos_cave_deathspeech_reactions07** - *Yeah!*
+* **glados.potatos_cave_deathspeech_reactions09** - *Oh, I like this guy.*
+* **glados.potatos_cave_deathspeech_reactions03** - *BURN HIS HOUSE DOWN!*
+* **glados.potatos_cave_deathspeech_reactions10** - *Burning people! He says what we're all thinking!*
+* **glados.potatos_cave_deathspeech_reactions12** - *Goodbye, sir.*
+## Test after Lemon Speech
+
+* **glados.potatos_sp_a3_end_peptalk01** - *I know things look bleak, but that crazy man down there was right. Let's not take these lemons! We are going to march right back upstairs and MAKE him put me back in my body!*
+* **glados.potatos_sp_a3_end_peptalk03** - *And he'll probably kill us, because he's incredibly powerful and I have no plan.*
+* **glados.potatos_sp_a3_end_peptalk06** - *Wow.*
+* **glados.potatos_sp_a3_end_peptalk05** - *I'm not going to lie to you, the odds are a million to one. And that's with some generous rounding.*
+* **glados.potatos_sp_a3_end_peptalk07** - *Still, though, let's get mad! If we're going to explode, let's at least explode with some dignity.*
+## Gel connection area
+
+* **glados.potatos_sp_a3_end_see_paradox_poster01** - *Wait! I've got an idea!*
+* **glados.potatos_sp_a3_end_see_paradox_poster06** - *That poster! Go look at it for a second, would you?*
+* **glados.potatos_sp_a3_end_paradox_poster_walkaway01** - *Okay, you didn't have time to stop, I understand, but that WAS actually important.*
+* **glados.potatos_sp_a3_end_paradox_explanation02** - *Paradoxes.*
+* **glados.potatos_sp_a3_end_paradox_explanation05** - *No A.I. can resist thinking about them.*
+* **glados.potatos_sp_a3_end_paradox_explanation04** - *I know how we can BEAT him.*
+* **glados.potatos_sp_a3_end_paradox_explanation06** - *If you can get me in front of him, I'll fry every circuit in that little idiot's head.*
+* **glados.potatos_paradoxinception06** - *As long as I don't listen to what I'm saying, I should be okay.*
+* **glados.potatos_sp_a3_end_paradox_explanation08** - *Probably.*
+* **glados.potatos_sp_a3_end_paradox_explanation09** - *Okay, so it's not the most watertight plan to go confront an omnipotent power-mad A.I. with.*
+* **glados.potatos_sp_a3_end_paradox_explanation10** - *Still. It's a better plan than exploding. Marginally.*
+# Chapter 8: The Itch
+## Frankenturrets
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
+* **** - **
 * **** - **
 * **** - **
 * **** - **
