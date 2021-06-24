@@ -1,5 +1,4 @@
 # Chapter 1: The Courtesy Call
-**[name (copy and paste it)]** - *[Voice line]*
 
 ## GLaDOS Reawakening
 
