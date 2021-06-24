@@ -414,15 +414,35 @@ GLaDOS Test Chamber 15
 * **glados.potatos_sp_a4_finale4_plugmein05** - *Go ahead, plug me in.*
 * **glados.potatos_a4_newrevenge01** - *Look, even if you think we're still enemies, we're enemies with a common interest: Revenge.*
 * **glados.potatos_sp_a4_finale3_tbeam11** - *You like revenge, right? Everybody likes revenge. Well, let's go get some.*
-## Final Battle0
+## Final Battle
 
 * **glados.potatos_sp_a4_finale4_corenags03** - *Good work! I'm delivering the first core up near the catwalk!*
 * **glados.potatos_sp_a4_finale4_corenags05** - *Grab it and attach it to him!*
 * **glados.potatos_sp_a4_finale4_corenags09** - *Okay, great! Here comes another core!*
 * **glados.potatos_sp_a4_finale4_corenags15** - *Here's another core! This one should do it!*
 ## Stalemate Button
-* **** - **
-* **** - **
-* **** - **
-* **** - **
-* **** - **
+
+* **glados.potatos_sp_a4_finale4_stalemate05** - *Yes! Come on!*
+* **glados.potatos_sp_a4_finale4_buttonnags01** - *Go press the button! Go press it!*
+* **glados.potatos_sp_a4_finale4_buttonnags09** - *We're so close! Go press the button!*
+* **glados.potatos_sp_a4_finale4_buttonnags10** - *Press it! Press the button!*
+* **glados.potatos_sp_a4_finale4_buttonnags05** - *Press it!*
+* **glados.potatos_sp_a4_finale4_buttonnags02** - *Press the button!*
+* **glados.potatos_sp_a4_finale4_buttonnags07** - *DO press it.*
+## Space
+
+* **(not found)** - *I already fixed it.*
+* **(not found)** - *And you are NOT coming back!*
+## Ending lines
+
+* **glados.epilogue03** - *Oh thank god, you're alright.*
+* **glados.epilogue04** - *You know, being Caroline taught me a valuable lesson. I thought you were my greatest enemy. When all along you were my best friend.*
+* **glados.epilogue10** - *The surge of emotion that shot through me when I saved your life taught me an even more valuable lesson: where Caroline lives in my brain.*
+* **glados.epilogue12** - *Goodbye, Caroline.*
+* **glados.epilogue14** - *You know, deleting Caroline just now taught me a valuable lesson. The best solution to a problem is usually the easiest one. And I'll be honest.*
+* **glados.epiloguekillyou02** - *Killing you? Is hard.*
+* **glados.epilogue19** - *You know what my days used to be like? I just tested. Nobody murdered me. Or put me in a potato. Or fed me to birds. I had a pretty good life.*
+* **glados.epilogue20** - *And then you showed up. You dangerous, mute lunatic. So you know what?*
+* **glados.epilogue23** - *You win.*
+* **glados.epilogue25** - *Just go.*
+* **glados.epilogue29** - *[gentle laughter] It's been fun. Don't come back.*
