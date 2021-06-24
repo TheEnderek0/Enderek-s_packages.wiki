@@ -9,6 +9,6 @@ Syntax is:
 ## Great thanks to contributors for helping to document sounds!
 ***
 Completed documentations:
-[GLaDOS - Singleplayer](https://github.com/TheEnderek0/Enderek-s_packages/wiki/GLaDOS-Voice-Lines---SP)
+* [GLaDOS - Singleplayer](https://github.com/TheEnderek0/Enderek-s_packages/wiki/GLaDOS-Voice-Lines---SP)
 
 
