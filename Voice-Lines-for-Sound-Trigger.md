@@ -1,6 +1,6 @@
 
 ***
-# Here you can find voiceline sound names for use in Sound Trigger.
+# Here you can find voice line sound names for use in Sound Trigger.
 
 Syntax is:
 * (sound name) - (voice line)
