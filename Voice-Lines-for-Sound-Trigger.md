@@ -9,6 +9,9 @@ Instructions
 
 Voicelines
 ----------
+
+## Scroll down to see the official documentation, if you can't find what you're looking for you can use these links:
+
 GLaDOS (Singleplayer): https://combineoverwiki.net/wiki/GLaDOS/Quotes/Portal_2_single-player
 
 GLaDOS (Cooperative): https://combineoverwiki.net/wiki/GLaDOS/Quotes/Portal_2_multiplayer
@@ -17,8 +20,7 @@ Wheatley: https://combineoverwiki.net/wiki/Wheatley/Quotes
 
 Cave Johnson: https://combineoverwiki.net/wiki/Cave_Johnson/Quotes
 
-Announcer:
-https://combineoverwiki.net/wiki/Aperture_Science_Announcement_System/Quotes
+Announcer: https://combineoverwiki.net/wiki/Aperture_Science_Announcement_System/Quotes
 
 Caroline: https://theportalwiki.com/wiki/Caroline_voice_lines
 
