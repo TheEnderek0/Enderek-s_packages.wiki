@@ -10,6 +10,7 @@ Syntax is:
 ***
 Completed documentations:
 * [GLaDOS - Singleplayer](https://github.com/TheEnderek0/Enderek-s_packages/wiki/GLaDOS-Voice-Lines---SP)
+* [Other](https://github.com/TheEnderek0/Enderek-s_packages/wiki/Sound-lines---other)
 * More to come later...
 
 
